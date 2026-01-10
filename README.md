@@ -1,0 +1,1 @@
+This is the source code of our paper 'Identification and validation of an explainable multimodal model for preoperative prediction of Textbook Outcome after kidney transplantation: a multicenter cohort study', will be release soon.
